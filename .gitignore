@@ -12,12 +12,27 @@
 /logs/*
 /modsrc/*
 /reobf/*
+/run/*
 /runtime/*
 /temp/*
+/temporary/*
 LICENSE.txt
 CHANGELOG
 
 /src/minecraft/*
+/src/main/java/buildcraft/*
+/src/main/java/cofh/*
+/src/main/java/micdoodle8/mods/miccore/*
+/src/main/resources/assets/minecraft/shaders/program/buildcraft/*
+/src/main/resources/buildcraft/*
+/src/main/resources/assets/buildcraftsilicon/*
+/src/main/resources/assets/buildcrafttransport/*
+/src/main/resources/assets/buildcraftfactory/*
+/src/main/resources/assets/buildcraftrobotics/*
+/src/main/resources/assets/buildcraftcore/*
+/src/main/resources/assets/buildcraftenergy/*
+/src/main/resources/assets/buildcraftbuilders/*
+/src/main/resources/assets/buildcraft/*
 !/src/minecraft/micdoodle8/
 !/src/minecraft/META-INF/
 !/src/minecraft/galacticraft_at.cfg
@@ -45,6 +60,7 @@ local.properties
 .classpath
 .settings/
 .loadpath
+.gradle/
 
 # External tool builders
 .externalToolBuilders/
@@ -58,6 +74,14 @@ local.properties
 # PDT-specific
 .buildpath
 
+#################
+## IntelliJ IDEA
+#################
+
+.idea/
+*.iml
+*.ipr
+*.iws
 
 #################
 ## Visual Studio
@@ -168,7 +192,7 @@ Desktop.ini
 dist
 build
 eggs
-parts
+#parts
 bin
 var
 sdist
@@ -190,3 +214,14 @@ pip-log.txt
 
 # Mac crap
 .DS_Store
+
+*.xcf
+
+#if miccore is in dependencies folder
+dependencies/main/resources/micdoodlecore_at.deobf
+dependencies/main/resources/micdoodlecore_at.cfg
+dependencies/main/resources/META-INF/MANIFEST.MF
+dependencies/main/java/micdoodle8/mods/miccore/*
+dependencies/main/java/codechicken/core/CCUpdateChecker.java
+
+!gradlew.bat
